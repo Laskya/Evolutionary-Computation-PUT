@@ -1,0 +1,13 @@
+instance;version;measure;points;pearson_r
+TSPA;avg;edges;1000;-0.6411
+TSPA;avg;nodes;1000;-0.4053
+TSPA;best;edges;999;-0.4338
+TSPA;best;nodes;999;-0.4874
+TSPA;ref;edges;1000;-0.5539
+TSPA;ref;nodes;1000;-0.6594
+TSPB;avg;edges;1000;-0.6466
+TSPB;avg;nodes;1000;-0.4442
+TSPB;best;edges;999;-0.4179
+TSPB;best;nodes;999;-0.3821
+TSPB;ref;edges;1000;-0.6043
+TSPB;ref;nodes;1000;-0.6776

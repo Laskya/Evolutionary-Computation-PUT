@@ -1,0 +1,18 @@
+TSPA Random: avg 263132.7 min 232767 max 290020, nearest lists 2.16 ms
+TSPA baseline     avg 76398.9 min 74089  4.140 ms  iters 131.7 evals 1970966  same 200  checks 200/200
+TSPA lm           avg 76387.7 min 74089  3.184 ms  iters 131.8 evals 123238  same 185  checks 200/200
+TSPA cand10       avg 80080.4 min 76341  1.826 ms  iters 125.0 evals 226882  same 0  checks 200/200
+TSPA cand15       avg 77535.3 min 73426  2.470 ms  iters 129.0 evals 359183  same 0  checks 200/200
+TSPA lm_cand5     avg 86361.5 min 80992  0.725 ms  iters 120.1 evals 7683  same 0  checks 200/200
+TSPA lm_cand10    avg 80098.1 min 76341  1.315 ms  iters 124.9 evals 14165  same 0  checks 200/200
+TSPA lm_cand15    avg 77525.9 min 73426  1.915 ms  iters 129.0 evals 20155  same 0  checks 200/200
+TSPA lm_cand20    avg 76668.6 min 74087  2.336 ms  iters 130.1 evals 25180  same 2  checks 200/200
+TSPB Random: avg 207121.2 min 184861 max 227890, nearest lists 2.68 ms
+TSPB baseline     avg 52676.4 min 50200  4.433 ms  iters 133.0 evals 1989826  same 200  checks 200/200
+TSPB lm           avg 52675.1 min 50200  3.042 ms  iters 132.9 evals 124112  same 176  checks 200/200
+TSPB cand10       avg 52778.6 min 50192  1.691 ms  iters 131.3 evals 233426  same 0  checks 200/200
+TSPB cand15       avg 52606.7 min 49986  2.666 ms  iters 132.2 evals 363946  same 11  checks 200/200
+TSPB lm_cand5     avg 54109.9 min 51396  0.850 ms  iters 127.1 evals 6844  same 0  checks 200/200
+TSPB lm_cand10    avg 52781.7 min 50192  1.269 ms  iters 131.5 evals 12911  same 0  checks 200/200
+TSPB lm_cand15    avg 52579.0 min 49986  1.755 ms  iters 132.3 evals 18092  same 11  checks 200/200
+TSPB lm_cand20    avg 52610.1 min 50081  2.186 ms  iters 133.1 evals 23057  same 63  checks 200/200

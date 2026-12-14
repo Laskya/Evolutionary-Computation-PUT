@@ -1,0 +1,40 @@
+TSPA  random                     solver= 232767 length= 140370 costs= 92397 python= 232767 feasible=True match=True
+TSPA  nn_end                     solver=  84362 length=  31319 costs= 53043 python=  84362 feasible=True match=True
+TSPA  nn_any                     solver=  72328 length=  21816 costs= 50512 python=  72328 feasible=True match=True
+TSPA  greedy_cycle               solver=  72590 length=  21570 costs= 51020 python=  72590 feasible=True match=True
+TSPA  nn_any_regret              solver= 110950 length=  21279 costs= 89671 python= 110950 feasible=True match=True
+TSPA  nn_any_weighted            solver=  72419 length=  20127 costs= 52292 python=  72419 feasible=True match=True
+TSPA  greedy_cycle_regret        solver= 112806 length=  21429 costs= 91377 python= 112806 feasible=True match=True
+TSPA  greedy_cycle_weighted      solver=  72011 length=  20248 costs= 51763 python=  72011 feasible=True match=True
+TSPA  ls_steepest_nodes_random   solver=  82411 length=  30042 costs= 52369 python=  82411 feasible=True match=True local_optimum=True
+TSPA  ls_steepest_nodes_greedy   solver=  71955 length=  21123 costs= 50832 python=  71955 feasible=True match=True local_optimum=True
+TSPA  ls_steepest_edges_random   solver=  74031 length=  22198 costs= 51833 python=  74031 feasible=True match=True local_optimum=True
+TSPA  ls_steepest_edges_greedy   solver=  71955 length=  21123 costs= 50832 python=  71955 feasible=True match=True local_optimum=True
+TSPA  ls_greedy_nodes_random     solver=  82251 length=  30160 costs= 52091 python=  82251 feasible=True match=True local_optimum=True
+TSPA  ls_greedy_nodes_greedy     solver=  71955 length=  21123 costs= 50832 python=  71955 feasible=True match=True local_optimum=True
+TSPA  ls_greedy_edges_random     solver=  73787 length=  21652 costs= 52135 python=  73787 feasible=True match=True local_optimum=True
+TSPA  ls_greedy_edges_greedy     solver=  71955 length=  21123 costs= 50832 python=  71955 feasible=True match=True local_optimum=True
+TSPA  ls_candidates_5_random     solver=  80992 length=  24637 costs= 56355 python=  80992 feasible=True match=True candidate_local_optimum=True full_local_optimum=False
+TSPA  ls_candidates_10_random    solver=  76341 length=  23745 costs= 52596 python=  76341 feasible=True match=True candidate_local_optimum=True full_local_optimum=False
+TSPA  ls_candidates_15_random    solver=  73426 length=  21357 costs= 52069 python=  73426 feasible=True match=True candidate_local_optimum=True full_local_optimum=False
+TSPA  ls_candidates_20_random    solver=  74087 length=  22915 costs= 51172 python=  74087 feasible=True match=True candidate_local_optimum=True full_local_optimum=True
+TSPB  random                     solver= 184861 length= 134927 costs= 49934 python= 184861 feasible=True match=True
+TSPB  nn_end                     solver=  56007 length=  24632 costs= 31375 python=  56007 feasible=True match=True
+TSPB  nn_any                     solver=  52915 length=  20068 costs= 32847 python=  52915 feasible=True match=True
+TSPB  greedy_cycle               solver=  55655 length=  19634 costs= 36021 python=  55655 feasible=True match=True
+TSPB  nn_any_regret              solver=  68761 length=  22801 costs= 45960 python=  68761 feasible=True match=True
+TSPB  nn_any_weighted            solver=  50485 length=  18835 costs= 31650 python=  50485 feasible=True match=True
+TSPB  greedy_cycle_regret        solver=  68150 length=  21400 costs= 46750 python=  68150 feasible=True match=True
+TSPB  greedy_cycle_weighted      solver=  52731 length=  16365 costs= 36366 python=  52731 feasible=True match=True
+TSPB  ls_steepest_nodes_random   solver=  59709 length=  28702 costs= 31007 python=  59709 feasible=True match=True local_optimum=True
+TSPB  ls_steepest_nodes_greedy   solver=  49978 length=  18458 costs= 31520 python=  49978 feasible=True match=True local_optimum=True
+TSPB  ls_steepest_edges_random   solver=  50200 length=  19506 costs= 30694 python=  50200 feasible=True match=True local_optimum=True
+TSPB  ls_steepest_edges_greedy   solver=  49346 length=  18808 costs= 30538 python=  49346 feasible=True match=True local_optimum=True
+TSPB  ls_greedy_nodes_random     solver=  57181 length=  26676 costs= 30505 python=  57181 feasible=True match=True local_optimum=True
+TSPB  ls_greedy_nodes_greedy     solver=  49978 length=  18458 costs= 31520 python=  49978 feasible=True match=True local_optimum=True
+TSPB  ls_greedy_edges_random     solver=  50797 length=  20084 costs= 30713 python=  50797 feasible=True match=True local_optimum=True
+TSPB  ls_greedy_edges_greedy     solver=  49797 length=  19391 costs= 30406 python=  49797 feasible=True match=True local_optimum=True
+TSPB  ls_candidates_5_random     solver=  51396 length=  20240 costs= 31156 python=  51396 feasible=True match=True candidate_local_optimum=True full_local_optimum=False
+TSPB  ls_candidates_10_random    solver=  50192 length=  19172 costs= 31020 python=  50192 feasible=True match=True candidate_local_optimum=True full_local_optimum=True
+TSPB  ls_candidates_15_random    solver=  49986 length=  19965 costs= 30021 python=  49986 feasible=True match=True candidate_local_optimum=True full_local_optimum=False
+TSPB  ls_candidates_20_random    solver=  50081 length=  19985 costs= 30096 python=  50081 feasible=True match=True candidate_local_optimum=True full_local_optimum=False

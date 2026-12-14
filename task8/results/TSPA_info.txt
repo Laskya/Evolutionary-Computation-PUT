@@ -1,0 +1,10 @@
+optima=1000
+best_index=986
+best_objective=73301
+avg_objective=76260.3
+worst_objective=80870
+reference_objective=71484
+identical_to_best_other_than_itself=0
+identical_to_reference=0
+avg_moves_per_local_search=416.776
+ls_time_ms=1375.79
